@@ -57,7 +57,7 @@ def main():
             break
 
         else:
-            print("Невідома команда")
+            print("Невідома комманда")
 
 
 if __name__ == "__main__":
